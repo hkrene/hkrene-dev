@@ -297,10 +297,11 @@ export const siteConfig: PortfolioConfig = {
   },
   certifications: {
     title: "Certificates",
+    // TODO: restore the real certificate URLs when they are ready.
     items: [
       {
         id: "certificate-1",
-        url: "https://nextjs.org/learn/certificate?course=react-foundations&user=45793&certId=react-foundations-45793-1771918035299",
+        url: "#",
         title: "React Foundations",
         domain: "nextjs.org",
         date: "2025",
@@ -308,7 +309,7 @@ export const siteConfig: PortfolioConfig = {
       },
       {
         id: "certificate-2",
-        url: "https://www.sololearn.com/certificates/CC-N1JK4PWH",
+        url: "#",
         title: "Web Development",
         domain: "sololearn.com",
         date: "2024",
@@ -316,7 +317,7 @@ export const siteConfig: PortfolioConfig = {
       },
       {
         id: "certificate-3",
-        url: "https://nextjs.org/learn/certificate?course=dashboard-app&user=45793&certId=dashboard-app-45793-1771919744029",
+        url: "#",
         title: "App Router",
         domain: "nextjs.org",
         date: "2025",
@@ -324,7 +325,7 @@ export const siteConfig: PortfolioConfig = {
       },
       {
         id: "certificate-4",
-        url: "https://www.sololearn.com/certificates/CC-FSTNML8K",
+        url: "#",
         title: "Introduction to CSS",
         domain: "sololearn.com",
         date: "2024",
@@ -332,7 +333,7 @@ export const siteConfig: PortfolioConfig = {
       },
       {
         id: "certificate-5",
-        url: "https://www.sololearn.com/certificates/CC-ATHOEG0Y",
+        url: "#",
         title: "Introduction to C#",
         domain: "sololearn.com",
         date: "2024",
@@ -340,7 +341,7 @@ export const siteConfig: PortfolioConfig = {
       },
       {
         id: "certificate-6",
-        url: "https://www.sololearn.com/certificates/CC-I0LF0CGS",
+        url: "#",
         title: "Javascript Intermediate",
         domain: "sololearn.com",
         date: "2024",
