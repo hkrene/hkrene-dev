@@ -20,8 +20,8 @@ built with the tools i use for actual product work
 clone the repo and install dependencies
 
 ```bash
-git clone https://github.com/AdityaKodez/adityaojha.git
-cd adityaojha
+git clone https://github.com/hkrene/hkrene-dev.git
+cd hkrene-dev
 npm install
 npm run dev
 ```
