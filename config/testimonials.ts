@@ -7,11 +7,10 @@ export const testimonialsSectionConfig = {
 /**
  * Friends' testimonies shown in the Community marquee and on /testimonials.
  *
- * To fill these in: replace each placeholder `name`, `role`, `content`, and
- * `avatar` with your friend's real details. `image` and `href` are optional —
- * leave `image` unset to show the `avatar` initials, or drop a portrait in
- * `public/testimonial/` and set `image: "/testimonial/<file>.webp"`. Set
- * `enabled: false` to hide an entry from the homepage marquee.
+ * `image` and `href` are optional — leave `image` unset to show the `avatar`
+ * initials, or drop a portrait in `public/testimonial/` and set
+ * `image: "/testimonial/<file>"`. Set `enabled: false` to hide an entry from
+ * the homepage marquee.
  */
 export const testimonialsConfig: Testimonial[] = [
   {
@@ -20,7 +19,7 @@ export const testimonialsConfig: Testimonial[] = [
     role: "CEO Techlay Hub",
     content: "Hkrene is an exceptional web developer with a keen eye for detail and a passion for creating seamless user experiences.",
     avatar: "F1",
-    image: "/testimonial/friend-1.webp",
+    image: "/testimonial/ben.jpeg",
     order: 1,
     enabled: true,
   },
@@ -30,17 +29,17 @@ export const testimonialsConfig: Testimonial[] = [
     role: "CEO FibTech",
     content: "Hkrene is a talented web developer who consistently delivers high-quality work and is always willing to help others.",
     avatar: "F2",
-    image: "/testimonial/friend-2.webp",
+    image: "/testimonial/emma.png",
     order: 2,
     enabled: true,
   },
   {
     id: "friend-3",
-    name: " Solange Chishugi",
+    name: "Solange Chishugi",
     role: "CEO Berakah Business",
     content: "Hkrene is a highly skilled web developer who consistently produces top-notch work and is a pleasure to collaborate with.",
     avatar: "F3",
-    image: "/testimonial/friend-3.webp",
+    image: "/testimonial/solange.jpeg",
     order: 3,
     enabled: true,
   },
@@ -50,7 +49,7 @@ export const testimonialsConfig: Testimonial[] = [
     role: "Web Developer",
     content: "Hkrene is a dedicated web developer who brings creativity and technical expertise to every project.",
     avatar: "F4",
-    image: "/testimonial/friend-4.webp",
+    image: "/testimonial/zabibu.jpeg",
     order: 4,
     enabled: true,
   },
@@ -60,7 +59,7 @@ export const testimonialsConfig: Testimonial[] = [
     role: "Digital Marketing Specialist",
     content: "Hkrene is a talented digital marketing specialist who consistently delivers results and is always willing to help others.",
     avatar: "F5",
-    image: "/testimonial/friend-5.webp",
+    image: "/testimonial/jay.jpeg",
     order: 5,
     enabled: true,
   },
@@ -70,7 +69,7 @@ export const testimonialsConfig: Testimonial[] = [
     role: "Bussiness Developer | Blockchain & Crypto expert",
     content: "Hkrene is a highly skilled business developer with expertise in blockchain and cryptocurrency, consistently delivering innovative solutions.",
     avatar: "F6",
-    image: "/testimonial/friend-6.webp",
+    image: "/testimonial/gedeon.jpeg",
     order: 6,
     enabled: true,
   },
