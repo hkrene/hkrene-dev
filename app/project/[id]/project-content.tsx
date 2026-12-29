@@ -82,11 +82,7 @@ export function ProjectContent({
                 alt={project.imageAlt}
                 fill
                 sizes="(min-width: 640px) 488px, 100vw"
-                className={cn(
-                  "object-cover object-top",
-                  project.imageTone === "light" &&
-                    "dark:[filter:invert(0.9)_hue-rotate(180deg)]",
-                )}
+                className="object-cover object-top"
                 priority
               />
             </PaperFrame>

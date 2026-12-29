@@ -691,18 +691,13 @@ export function ProjectExplorer({
                   width={600}
                   height={338}
                   sizes="276px"
-                  className="aspect-video w-full object-cover saturate-[0.7]"
+                  className="aspect-video w-full object-cover"
                 />
               ) : (
                 <div className="flex aspect-video w-full items-center justify-center text-muted-foreground">
                   <ImageIcon aria-hidden="true" className="size-8 stroke-[1.25]" />
                 </div>
               )}
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 opacity-[0.12] mix-blend-multiply dark:mix-blend-screen"
-                style={PAPER_TEXTURE}
-              />
             </div>
             <div className="flex items-start gap-3 pt-2">
               <div className="line-clamp-2 min-w-0 flex-1 font-serif text-lg italic leading-5">

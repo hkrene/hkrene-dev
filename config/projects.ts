@@ -148,7 +148,7 @@ export const projectsConfig: Project[] = [
       "A multilingual, interactive mapping web application for exploring Kariakoo, a major commercial district in Dar es Salaam, Tanzania.",
     content:
       "Ramani Kariakoo is an interactive mapping web application focused on Kariakoo, a major commercial district in Dar es Salaam, Tanzania.\n\nKey features visible on the interface include:\n\n- **Multilingual Support:** The platform can be navigated in Kiswahili, English, and Français.\n- **Customizable Map Views:** Users can switch between standard Map and Satellite layers, as well as Auto, Light, and Dark display themes.\n- **Interactive Exploration:** Includes zoom controls (＋) and an \"Explore\" feature for browsing the area.",
-    image: "/projects/kariakoo-market.png",
+    image: "/projects/kariakoo-market.jpeg",
     imageAlt: "Ramani Kariakoo interactive map preview",
     imageTone: "dark",
     liveUrl: "https://kariakoo-map.vercel.app/",
