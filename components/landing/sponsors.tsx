@@ -23,7 +23,7 @@ import {
   type ReactNode,
 } from "react";
 import { FaXTwitter } from "react-icons/fa6";
-import { SiBuymeacoffee } from "react-icons/si";
+import { SiBuymeacoffee, SiTelegram } from "react-icons/si";
 
 const Avvvatars = dynamic(() => import("avvvatars-react"), { ssr: false });
 
@@ -47,6 +47,12 @@ const supportTiles = {
   },
   x: {
     Icon: FaXTwitter,
+    BadgeIcon: Message,
+    tile: "bg-secondary text-foreground ring-foreground/10",
+    badge: "bg-foreground text-background",
+  },
+  telegram: {
+    Icon: SiTelegram,
     BadgeIcon: Message,
     tile: "bg-secondary text-foreground ring-foreground/10",
     badge: "bg-foreground text-background",

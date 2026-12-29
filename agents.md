@@ -178,7 +178,7 @@ The home page is a loop, not a hand-written layout.
   The invitation links directly to `/api/sponsor-checkout` with a plain anchor
   so visitors continue to Dodo's hosted checkout.
   A second row under the supporters holds the support links from
-  `sponsorSupportLinks` in `config/sponsors.ts`: Buy me a coffee and Talk on X.
+  `sponsorSupportLinks` in `config/sponsors.ts`: Buy me a coffee and Talk on Telegram.
   Each tile has a small corner badge and shows its label in a tooltip on hover
   and keyboard focus.
   Its “Sponsors” heading matches

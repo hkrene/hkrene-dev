@@ -383,7 +383,7 @@ export interface SponsorSupportLink {
   /** Accessible name, and the text shown beside the custom cursor on hover. */
   label: string;
   href: string;
-  icon: "coffee" | "x";
+  icon: "coffee" | "x" | "telegram";
   order: number;
   enabled?: boolean;
 }

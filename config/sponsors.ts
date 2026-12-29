@@ -1,5 +1,5 @@
 import generatedSponsors from "@/config/sponsors.generated.json";
-import { xChatUrl } from "@/config/socials";
+import { socialsConfig } from "@/config/socials";
 import type {
   Sponsor,
   SponsorPageConfig,
@@ -108,6 +108,10 @@ export const sponsorPageConfig: SponsorPageConfig = {
 /** Dodo product id for the $5 orbit seat, used to create checkout sessions. */
 export const orbitSeatProductId = process.env.DODO_ORBIT_SEAT_PRODUCT_ID ?? "";
 
+const telegramUrl =
+  socialsConfig.find((social) => social.id === "telegram")?.href ??
+  "https://t.me/hkrene";
+
 /** Tiles under the supporter list: a tip jar and a direct line to the author. */
 export const sponsorSupportLinks: SponsorSupportLink[] = [
   {
@@ -119,10 +123,10 @@ export const sponsorSupportLinks: SponsorSupportLink[] = [
     enabled: true,
   },
   {
-    id: "talk-on-x",
-    label: "Talk on X",
-    href: xChatUrl,
-    icon: "x",
+    id: "talk-on-telegram",
+    label: "Talk on Telegram",
+    href: telegramUrl,
+    icon: "telegram",
     order: 2,
     enabled: true,
   },
