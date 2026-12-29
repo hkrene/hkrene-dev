@@ -108,7 +108,7 @@ async function fetchContributionsPage(
     });
 
     if (!response.ok) {
-      console.error("GitHub API request failed:", response.status);
+      console.warn(`GitHub API request failed: ${response.status}`);
       return null;
     }
 
@@ -120,7 +120,11 @@ async function fetchContributionsPage(
 
     return json.data?.user?.contributionsCollection ?? null;
   } catch (error) {
-    console.error("GitHub API request failed.", error);
+    if (isNetworkError(error)) {
+      console.warn("GitHub contributions unavailable (network).");
+    } else {
+      console.error("GitHub API request failed.", error);
+    }
     return null;
   }
 }
@@ -140,6 +144,16 @@ function parseContributionCount(text: string) {
  * rendered as HTML. Parse it so the section still works for visitors and local
  * development without a personal access token.
  */
+function isNetworkError(error: unknown) {
+  if (!(error instanceof Error)) return false;
+  if (error.name === "AbortError") return true;
+  const code = (error as NodeJS.ErrnoException).code;
+  if (typeof code === "string") {
+    return ["ENOTFOUND", "ECONNREFUSED", "ECONNRESET", "ETIMEDOUT", "EAI_AGAIN", "ENETUNREACH"].includes(code);
+  }
+  return error.message.toLowerCase().includes("fetch failed");
+}
+
 async function fetchPublicContributions(
   username: string,
 ): Promise<Contribution[]> {
@@ -158,7 +172,7 @@ async function fetchPublicContributions(
     );
 
     if (!response.ok) {
-      console.error("GitHub contributions page request failed:", response.status);
+      console.warn(`GitHub contributions page request failed: ${response.status}`);
       return [];
     }
 
@@ -190,7 +204,11 @@ async function fetchPublicContributions(
 
     return contributions.sort((a, b) => a.date.localeCompare(b.date));
   } catch (error) {
-    console.error("GitHub contributions page request failed.", error);
+    if (isNetworkError(error)) {
+      console.warn("GitHub contributions unavailable (network).");
+    } else {
+      console.error("GitHub contributions page request failed.", error);
+    }
     return [];
   }
 }

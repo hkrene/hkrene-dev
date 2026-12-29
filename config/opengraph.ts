@@ -14,7 +14,7 @@ export const openGraphConfig = {
     testimonials: {
       title: "Testimonials",
       description:
-        "In their own words. From designers, developers, and founders who took a look at the work.",
+        "In their own words. Notes from friends about the work and the person behind it.",
     },
     sponsor: {
       title: "Sponsor",

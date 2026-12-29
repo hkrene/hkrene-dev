@@ -131,8 +131,8 @@ All types live in `config/types.ts`.
 - **`SocialLink`**, `id`, `platform`, `handle`, `href`, `icon`, `order`,
   `enabled`, `action` (`copy`, `external`, `mailto`), `copyValue`,
   `shortcutKey`, `tooltipDefault`.
-- **`Testimonial`**, `id`, `name`, `role`, `content`, `avatar`, `image`,
-  `href` (optional), `order`, `enabled`.
+- **`Testimonial`**, `id`, `name`, `role`, `content`, `avatar`, `image`
+  (optional), `href` (optional), `order`, `enabled`.
 - **`Project`**, `id`, `title` (name only), `tagline`, `description` (one
   sentence), `content` (one short paragraph), `image`, `imageAlt`,
   `imageTone` (`light` screenshots are inverted in dark mode), `faviconTone`

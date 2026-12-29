@@ -209,8 +209,8 @@ export interface Testimonial {
   role: string;
   content: string;
   avatar: string;
-  image: string;
-  /** Permalink to the original X or Reddit post, when one exists. */
+  image?: string;
+  /** Permalink to the original post or profile, when one exists. */
   href?: string;
   order: number;
   enabled?: boolean;
