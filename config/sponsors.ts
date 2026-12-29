@@ -117,7 +117,7 @@ export const sponsorSupportLinks: SponsorSupportLink[] = [
   {
     id: "buy-me-a-coffee",
     label: "Buy me a coffee",
-    href: "https://buymeacoffee.com/adikodez",
+    href: "https://buymeacoffee.com/hkrene",
     icon: "coffee",
     order: 1,
     enabled: true,

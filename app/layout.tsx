@@ -164,6 +164,7 @@ export default function RootLayout({
       </head>
       <body
         className={`${geistMono.variable} antialiased`}
+        suppressHydrationWarning
       >
         <noscript>
           <style>{`.no-js-visible { opacity: 1 !important; transform: none !important; filter: none !important; stroke-dashoffset: 0 !important; stroke-dasharray: none !important; }`}</style>
