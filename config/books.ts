@@ -182,6 +182,21 @@ export const booksConfig: Book[] = [
     spine: { src: "/images/books/habit-of-winning-spine.webp", height: 252, width: 30 },
     order: 9,
   },
+  {
+    id: "righteous-mind",
+    title: "The Righteous Mind",
+    author: "Jonathan Haidt",
+    cover: {
+      src: "/images/books/righteous-mind.webp",
+      width: 558,
+      height: 860,
+      alt: "The Righteous Mind by Jonathan Haidt, cream cover",
+    },
+    sourceUrl: "https://righteousmind.com",
+    coverSourceUrl: "local: ~/Downloads/righteous-mind.jpeg",
+    spine: { src: "/images/books/righteous-mind-spine.webp", height: 254, width: 35 },
+    order: 10,
+  },
 ];
 
 export function getEnabledBooks() {
