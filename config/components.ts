@@ -6,6 +6,13 @@ export const componentsSectionConfig = {
   /** How many registry entries the home page previews before "See all". */
   previewCount: 4,
   seeMoreLabel: "See all",
+  /** Credit shown below the home teaser for the original component library. */
+  shoutout: {
+    before: "Big thanks to",
+    name: "Aditya",
+    after: "for the component library.",
+    href: "https://akoder.xyz/",
+  },
   /** Copy for the suggestion entry point, dialog, and submit feedback. */
   suggestion: {
     cardTitle: "Suggest a component",

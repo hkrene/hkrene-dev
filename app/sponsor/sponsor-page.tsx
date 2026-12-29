@@ -21,9 +21,9 @@ import { SponsorCta } from "./sponsor-cta";
 const enabledTiers = sponsorTiers.filter((tier) => tier.enabled !== false);
 const seatPrice = enabledTiers[0]?.price ?? 5;
 
-const X_URL =
-  socialsConfig.find((social) => social.id === "x")?.href ??
-  "https://x.com/0Xhkrene";
+const TELEGRAM_URL =
+  socialsConfig.find((social) => social.id === "telegram")?.href ??
+  "https://t.me/hkrene";
 
 const quietLinkClass =
   "micro-transition rounded-sm text-foreground underline underline-offset-4 hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring";
@@ -127,12 +127,12 @@ export function SponsorPage() {
             <p className="text-xs leading-relaxed text-muted-foreground">
               One payment, no subscription. Questions?{" "}
               <a
-                href={X_URL}
+                href={TELEGRAM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={quietLinkClass}
               >
-                DM me on X
+                DM on Telegram
                 <ArrowUpRight aria-hidden className="ml-0.5 inline size-3" />
                 <span className="sr-only">, opens in a new tab</span>
               </a>
