@@ -11,7 +11,6 @@ import {
 import dynamic from "next/dynamic";
 import { DiscordStatus } from "@/components/landing/discord-status";
 import { TrazoColophon } from "@/components/landing/trazo-colophon";
-import { SiteSticker } from "@/components/shared/site-sticker";
 import { footerClientConfig as footerConfig } from "@/config/site-client";
 import styles from "./footer-scene.module.css";
 
@@ -152,14 +151,19 @@ export function FooterScene({ children }: { children: ReactNode }) {
           style={{ "--item-delay": "320ms" } as CSSProperties}
         >
           <p className="text-center font-mono text-[11px] leading-relaxed tracking-[0.06em] text-muted-foreground">
-            {footerConfig.credit}
-            <SiteSticker
-              name="coffee"
-              size="1.6em"
-              loading="lazy"
-              className="ml-1.5 align-middle"
-              aria-hidden="true"
-            />
+            {footerConfig.creditHref ? (
+              <a
+                href={footerConfig.creditHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-sm underline underline-offset-4 transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+              >
+                {footerConfig.credit}
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            ) : (
+              footerConfig.credit
+            )}
           </p>
         </div>
 
