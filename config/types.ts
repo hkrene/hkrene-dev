@@ -179,7 +179,9 @@ export type SkillIcon =
   | "trpc"
   | "tanstack"
   | "claude"
-  | "cursor";
+  | "cursor"
+  | "adonisjs"
+  | "opencode";
 
 export interface SocialLink {
   id: string;

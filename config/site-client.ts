@@ -11,8 +11,8 @@ export const personalClientConfig: PersonalInfo = {
   fullName: "Hirwa Rene",
   firstName: "Hirwa",
   avatar: {
-    src: "/images/profile-mascot-sticker.webp",
-    alt: "Profile avatar sticker",
+    src: "/favicon.svg",
+    alt: "Hirwa Rene avatar",
     fallback: "HR",
   },
   location: {
@@ -45,7 +45,7 @@ export const footerClientConfig: FooterConfig = {
 };
 
 export const trazoColophonConfig: TrazoColophonConfig = {
-  label: "Explore the Trazo sticker library",
-  ctaLabel: "Explore Trazo",
-  href: "https://trazo.akoder.xyz/library?utm_source=akoder.xyz&utm_medium=referral&utm_campaign=portfolio_stickers&utm_content=site_colophon",
+  label: "Explore Coinlect",
+  ctaLabel: "Explore Coinlect",
+  href: "https://coinlect.org",
 };

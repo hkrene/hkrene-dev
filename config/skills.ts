@@ -96,6 +96,14 @@ export const skillsConfig: SkillItem[] = [
     order: 10,
     enabled: true,
   },
+  {
+    id: "adonisjs",
+    name: "Adonis JS",
+    icon: "adonisjs",
+    category: "backend",
+    order: 14,
+    enabled: true,
+  },
 
   // Workflow & AI
   {
@@ -120,6 +128,14 @@ export const skillsConfig: SkillItem[] = [
     icon: "claude",
     category: "workflow-ai",
     order: 13,
+    enabled: true,
+  },
+  {
+    id: "opencode",
+    name: "Opencode",
+    icon: "opencode",
+    category: "workflow-ai",
+    order: 15,
     enabled: true,
   },
 ];

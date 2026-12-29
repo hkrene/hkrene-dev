@@ -147,9 +147,11 @@ function Artwork({ presence, active }: { presence: Presence; active: boolean }) 
             alt=""
             width={28}
             height={28}
-            /* Local artwork rides the optimizer; remote Discord and Spotify
-               images keep their direct URLs. */
-            unoptimized={!presence.image!.startsWith("/")}
+            /* Local raster artwork rides the optimizer; SVGs and remote
+               Discord and Spotify images keep their direct URLs. */
+            unoptimized={
+              !presence.image!.startsWith("/") || presence.image!.endsWith(".svg")
+            }
             className={cn(
               "size-full rounded-md object-cover",
               presence.status === "offline" && "grayscale",

@@ -5,6 +5,7 @@ import AiSdk from "@/public/stacks/ai-sdk";
 import AuthIcon from "@/public/stacks/auth";
 import CursorIcon from "@/public/stacks/cursor";
 import NextjsIcon from "@/public/stacks/nextjs";
+import OpencodeIcon from "@/public/stacks/opencode";
 import PrismaIcon from "@/public/stacks/prisma";
 import ReactIcon from "@/public/stacks/react";
 import ShadcnIcon from "@/public/stacks/shadcn";
@@ -14,7 +15,7 @@ import TSIcon from "@/public/stacks/ts";
 import JSIcon from "@/public/stacks/js";
 import type { ComponentType } from "react";
 import { BsClaude } from "react-icons/bs";
-import { SiReactquery } from "react-icons/si";
+import { SiAdonisjs, SiReactquery } from "react-icons/si";
 
 const skillIconMap: Record<SkillIcon, ComponentType<{ size: string }>> = {
   nextjs: NextjsIcon,
@@ -30,6 +31,8 @@ const skillIconMap: Record<SkillIcon, ComponentType<{ size: string }>> = {
   prisma: PrismaIcon,
   trpc: TrpcIcon,
   cursor: CursorIcon,
+  adonisjs: SiAdonisjs,
+  opencode: OpencodeIcon,
 };
 
 const enabledSkills = skillsConfig
