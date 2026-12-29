@@ -247,13 +247,9 @@ function WorkRow({
   const [titleName, titleSubtitle] = project.title.split(" — ");
   const name = project.subtitle ? project.title : titleName;
   const subtitle = project.subtitle ?? titleSubtitle;
-  const href = project.href ?? project.liveUrl ?? (project.id ? `/project/${project.id}` : "#");
-  const isExternal = Boolean(
-    project.liveUrl ||
-      (project.href &&
-        (project.href.startsWith("http://") ||
-          project.href.startsWith("https://"))),
-  );
+  const href = project.href ?? (project.id ? `/project/${project.id}` : "#");
+  const isExternal =
+    href.startsWith("http://") || href.startsWith("https://");
 
   const handleClick = () => {
     onProjectClick?.(project, isExternal ? "external_url" : "case_study", href);

@@ -121,4 +121,42 @@ export const projectsConfig: Project[] = [
     order: 6,
     enabled: true,
   },
+  {
+    id: "wezalabs",
+    title: "WezaLabs",
+    tagline: "AI implementation studio for service businesses",
+    description:
+      "An AI implementation studio that builds automated systems for lead capture, CRM workflows, client onboarding, and daily operations.",
+    content:
+      "WezaLabs is an AI implementation studio that helps service businesses identify operational bottlenecks and build automated systems for lead capture, CRM workflows, client onboarding, and daily operations.",
+    image: "/projects/wezalabs.jpeg",
+    imageAlt: "WezaLabs website preview",
+    imageTone: "light",
+    liveUrl: "https://wezalabs.vercel.app/",
+    tags: ["AI", "Automation", "Lead capture", "CRM"],
+    year: 2026,
+    status: "shipped",
+    category: "AI & Automation",
+    order: 7,
+    enabled: true,
+  },
+  {
+    id: "ramani-kariakoo",
+    title: "Ramani Kariakoo",
+    tagline: "Interactive map of Kariakoo, Dar es Salaam",
+    description:
+      "A multilingual, interactive mapping web application for exploring Kariakoo, a major commercial district in Dar es Salaam, Tanzania.",
+    content:
+      "Ramani Kariakoo is an interactive mapping web application focused on Kariakoo, a major commercial district in Dar es Salaam, Tanzania.\n\nKey features visible on the interface include:\n\n- **Multilingual Support:** The platform can be navigated in Kiswahili, English, and Français.\n- **Customizable Map Views:** Users can switch between standard Map and Satellite layers, as well as Auto, Light, and Dark display themes.\n- **Interactive Exploration:** Includes zoom controls (＋) and an \"Explore\" feature for browsing the area.",
+    image: "/projects/kariakoo-market.png",
+    imageAlt: "Ramani Kariakoo interactive map preview",
+    imageTone: "dark",
+    liveUrl: "https://kariakoo-map.vercel.app/",
+    tags: ["Interactive map", "Multilingual", "Kariakoo", "Web app"],
+    year: 2026,
+    status: "shipped",
+    category: "Mapping",
+    order: 8,
+    enabled: true,
+  },
 ];
