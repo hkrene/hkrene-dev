@@ -64,16 +64,9 @@ export function ComponentHighlights() {
 
       <div className="flex justify-center items-center border-b py-3 text-xs text-muted-foreground">
         {componentsSectionConfig.shoutout.before}{" "}
-        <a
-          href={componentsSectionConfig.shoutout.href}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="ml-1 inline-flex items-center gap-1 underline underline-offset-4 transition-colors hover:text-foreground"
-        >
+        <span className="ml-1 font-medium text-foreground">
           {componentsSectionConfig.shoutout.name}
-          <ArrowUpRightCircle className="size-3" />
-          <span className="sr-only"> (opens in a new tab)</span>
-        </a>
+        </span>
         {" " + componentsSectionConfig.shoutout.after}
       </div>
     </section>

@@ -11,7 +11,6 @@ export const componentsSectionConfig = {
     before: "Big thanks to",
     name: "Aditya",
     after: "for the component library.",
-    href: "https://akoder.xyz/",
   },
   /** Copy for the suggestion entry point, dialog, and submit feedback. */
   suggestion: {

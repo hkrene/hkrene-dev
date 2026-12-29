@@ -37,7 +37,6 @@ export const footerClientConfig: FooterConfig = {
   quote: "The soul becomes dyed with the color of its thoughts.",
   attribution: "Marcus Aurelius",
   credit: "Cloned and inspired by Aditya",
-  creditHref: "https://akoder.xyz/",
   artwork: {
     src: "/images/footer-garden-strip.webp",
     width: 1264,

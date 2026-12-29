@@ -124,8 +124,6 @@ export interface FooterConfig {
   quote: string;
   attribution: string;
   credit: string;
-  /** Optional link target for the footer credit. */
-  creditHref?: string;
   artwork: {
     src: string;
     width: number;

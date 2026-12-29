@@ -151,19 +151,7 @@ export function FooterScene({ children }: { children: ReactNode }) {
           style={{ "--item-delay": "320ms" } as CSSProperties}
         >
           <p className="text-center font-mono text-[11px] leading-relaxed tracking-[0.06em] text-muted-foreground">
-            {footerConfig.creditHref ? (
-              <a
-                href={footerConfig.creditHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-sm underline underline-offset-4 transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
-              >
-                {footerConfig.credit}
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-            ) : (
-              footerConfig.credit
-            )}
+            {footerConfig.credit}
           </p>
         </div>
 
