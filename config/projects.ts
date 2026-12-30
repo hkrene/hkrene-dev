@@ -217,4 +217,23 @@ export const projectsConfig: Project[] = [
     order: 11,
     enabled: true,
   },
+  {
+    id: "techlay-hub",
+    title: "Techlay Hub",
+    tagline: "Software development agency in Lubumbashi, DRC",
+    description:
+      "A French-first website for Techlayhub, a Lubumbashi-based software development agency building showcase sites, web apps, mobile apps, and SaaS products for startups.",
+    content:
+      "Techlay Hub (Techlayhub) is a software development agency based in Lubumbashi, Democratic Republic of the Congo. Its website presents the studio's brutalist, high-performance take on digital products: *\"Transformez votre idée en produit digital qui convertit. Sites web ultra-rapides, applications qui scalent, interfaces qui vendent.\"*\n\n**Services**\n\n- **Sites Vitrine Premium:** fast, SEO-optimised showcase sites of up to 5 pages with responsive design and modern animations, delivered in about 2 weeks.\n- **Applications Web Dynamiques:** web platforms with a robust backend, real-time features, admin dashboards, and third-party API integrations such as payments and analytics.\n- **Apps Mobiles Native:** iOS and Android experiences built for performance and conversion.\n- **Architecture SaaS Complète:** multi-user SaaS products with payments, analytics, automatic scaling, and enterprise-grade security.\n\n**Process & stack**\n\nThe agency works through strategic discovery, technical architecture, design & development, then launch and continuous optimisation (SEO, speed, security). Projects use React, Next.js, Node.js, TypeScript, and cloud infrastructure like AWS and Vercel.\n\nThe site also lays out transparent Starter, Pro, and Enterprise plans with progressive payment milestones, three months of post-launch support, and a free 30-minute consultation reachable by email (`hello@techlayhub.com`) or WhatsApp — with a live Kinshasa (UTC+1) clock in the header.",
+    image: "/projects/techlayhub.png",
+    imageAlt: "Techlay Hub agency website preview",
+    imageTone: "dark",
+    liveUrl: "https://techlayhub.com",
+    tags: ["Agency", "Web app", "SaaS", "Lubumbashi"],
+    year: 2024,
+    status: "shipped",
+    category: "Agency",
+    order: 12,
+    enabled: true,
+  },
 ];
