@@ -18,6 +18,7 @@ import BrandNextjs from "@/public/stacks/nextjs";
 import X from "@/public/x-icon";
 import { BookmarkCheckIcon } from "@/components/shared/site-icons";
 import { FaYoutube } from "react-icons/fa";
+import { SiSubstack } from "react-icons/si";
 
 export const aboutGreetings: AboutGreetings = {
   morning: "Good morning !",
@@ -292,6 +293,20 @@ export const siteConfig: PortfolioConfig = {
         title: "Attention Is All You Need",
         domain: "arxiv.org",
         icon: BookmarkCheckIcon,
+      },
+      {
+        id: "9",
+        url: "https://substack.com/@razkia/note/p-188553229?r=5ksi95",
+        title: "I Lust, Therefore I Am: The Ethics of Desire",
+        domain: "substack.com",
+        icon: SiSubstack,
+      },
+      {
+        id: "10",
+        url: "https://substack.com/@themuseandthemelody/note/p-185360809?r=5ksi95",
+        title: "The Art of Being Unreachable",
+        domain: "substack.com",
+        icon: SiSubstack,
       },
     ],
   },
