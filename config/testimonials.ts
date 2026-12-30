@@ -57,7 +57,7 @@ export const testimonialsConfig: Testimonial[] = [
     id: "friend-5",
     name: "Jay Baviudi",
     role: "Digital Marketing Specialist",
-    content: "Rene is a talented digital marketing specialist who consistently delivers results and is always willing to help others.",
+    content: "Rene is a talented web developer who builds clean, responsive sites and consistently delivers polished work on time.",
     avatar: "F5",
     image: "/testimonial/jay.jpeg",
     order: 5,
